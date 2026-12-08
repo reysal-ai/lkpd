@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mencari Juara Kelas</title>
+</head>
+<body>
+
+    
+
+    <script>
+        // let juara = "";
+        // let nilaiTertinggi = 0;
+
+        // for (let i = 1; i <= 15; i++) {
+        //     let nama = prompt("Masukkan nama siswa ke-" + i + ":");
+
+        //     let mtk = Number(prompt("Nilai MTK:"));
+        //     let indo = Number(prompt("Nilai INDO:"));
+        //     let ingg = Number(prompt("Nilai INGG:"));
+        //     let dpk = Number(prompt("Nilai DPK:"));
+        //     let agama = Number(prompt("Nilai Agama:"));
+
+        //     let kehadiran = Number(
+        //         prompt("Kehadiran siswa (%):")
+        //     );
+
+        //     let total = mtk + indo + ingg + dpk + agama;
+
+        //     if (total >= 475 && kehadiran === 100) {
+
+        //         if (total > nilaiTertinggi) {
+        //             nilaiTertinggi = total;
+        //             juara = nama;
+        //         }
+        //     }
+        // }
+
+        // if (juara !== "") {
+        //     document.write("<h3>Juara Kelas: " + juara + "</h3>");
+        //     document.write("Total Nilai: " + nilaiTertinggi);
+        // } else {
+        //     document.write("<h3>Tidak ada siswa yang memenuhi syarat</h3>");
+        // }
+
+        //no2//
+
+                function ayam(){
+        let vip = Number(prompt("Membeli Tiket VIP sejumlah:"));
+        let eksekutif = Number(prompt("Membeli Tiket Eksekutif sejumlah:"));
+        let ekonomi = Number(prompt("Membeli Tiket Ekonomi sejumlah:"));
+
+        let untungVIP = 5;
+            if (vip >= 35) {
+                untungVIP = 25;
+            } else if (vip >= 20) {
+                untungVIP = 15;
+            }
+
+        let untungEksekutif = 2;
+            if (eksekutif >= 40) {
+                untungEksekutif = 20;
+            } else if (eksekutif >= 20) {
+                untungEksekutif = 10;
+            }
+
+        let hasilVIP = vip * 100000 * untungVIP / 100;
+        let hasilEksekutif = eksekutif * 75000 * untungEksekutif / 100;
+        let hasilEkonomi = ekonomi * 50000 * 7 / 100;
+
+        let totalTiket = vip + eksekutif + ekonomi;
+        let totalUntung = hasilVIP + hasilEksekutif + hasilEkonomi;
+
+        alert("Untung VIP: Rp." + hasilVIP +
+        "\nUntung Eksekutif: Rp." + hasilEksekutif +
+        "\nUntung Ekonomi: Rp." + hasilEkonomi +
+        "\nTotal tiket: " + totalTiket +
+        "\nTotal keuntungan: Rp" + totalUntung);
+
+        }
+        ayam()
+
+    </script>
+
+</body>
+</html>
