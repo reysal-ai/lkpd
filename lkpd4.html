@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+//     function hitungGrade() {
+//     let pabp =  Number(prompt("Masukan nilai PABP"))
+//     let matematika =  Number(prompt("Masukan nilai MTK"))
+//     let dpk =  Number(prompt("Masukan nilai DPK"))
+//     let rata = (pabp + matematika + dpk) / 3
+//     let grade
+
+//     if (rata >= 80 && rata <= 100) {
+//         grade = "A"
+//     } else if (rata >= 75) {
+//         grade = "B"
+//     } else if (rata >= 65) {
+//         grade = "C"
+//     } else if (rata >= 45) {
+//         grade = "D"
+//     } else if (rata >= 0) {
+//         grade = "E"
+//     } else {
+//         grade = "K"
+//     }
+
+//     alert("Nilai rata-rata: " + rata +
+//           "\nGrade: " + grade
+//         )
+// } hitungGrade()
+//   try{
+//             gaji(); 
+//         }catch(err){
+//             alert("code error! \n" + err.name +  " " + err.message);
+//         }
+  
+    //no2//
+   
+   
+    function dataPegawai() {
+    let kode = prompt("Masukkan kode pegawai:")
+    let golongan = kode.substring(0, 1)
+    let tanggal = kode.substring(1, 3)
+    let bulan = kode.substring(3, 5)
+    let tahun = kode.substring(5, 9)
+    let nomor = kode.substring(9, 11)
+
+    let namaBulan = [
+        "JANUARI", "FEBRUARI", "MARET",
+        "APRIL", "MEI", "JUNI",
+        "JULI", "AGUSTUS", "SEPTEMBER",
+        "OKTOBER", "NOVEMBER", "DESEMBER"
+    ]
+
+    alert("Golongan: " + golongan +
+          "\nTanggal lahir: " + tanggal +
+          "\nBulan lahir: " + namaBulan[Number(bulan) - 1] +
+          "\nTahun lahir: " + tahun +
+          "\nNomor urut: " + nomor
+        )
+
+} dataPegawai();
+ try{
+            gaji(); 
+        }catch(err){
+            alert("code error! \n" + err.name +  " " + err.message);
+        }
+
+//no3//
+
+
+//     function tambahDetik() {
+//     let jam = Number(prompt("Masukkan jam:"));
+//     let menit = Number(prompt("Masukkan menit:"));
+//     let detik = Number(prompt("Masukkan detik:"));
+
+//     detik = detik + 1;
+
+//     if (detik == 60) {
+//         detik = "00";
+//         menit = menit + 1;
+//     }
+
+//     if (menit == 60) {
+//         menit = "00";
+//         jam = jam + 1;
+//     }
+
+//     if (jam == 24) {
+//         jam = "00";
+//     }
+
+//     alert(
+//         jam + ":" + menit + ":" + detik
+//     )
+
+// }tambahDetik();
+    // try{
+    //         gaji(); 
+    //     }catch(err){
+    //         alert("code error! \n" + err.name +  " " + err.message);
+    //     } 
+    
+    </script>
+</body> 
+</html>

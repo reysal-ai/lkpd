@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="hitung()" align="center">pencet</button>
+<table border="1" align="center">
+    <tr>
+        <th>hasil nya</th>
+    </tr>
+    <tr>
+        <td id="hasil"></td>
+    </tr>
+</table>
+
+<script>
+function hitung() {
+    let hasil = "";
+
+    for (let i = 1; i <= 50; i++) {
+        hasil += i + "<br>";
+    }
+
+    document.getElementById("hasil").innerHTML = hasil;
+} try{
+            gaji(); 
+        }catch(err){
+            alert("code error! \n" + err.name +  " " + err.message);
+        }
+
+</script>
+</body>
+</html>

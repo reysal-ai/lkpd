@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Pembelian Jeruk</title>
+
+    <style>
+     body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3e0;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h2 {
+            color: #e67e22;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin: 10px;
+        }
+
+        button {
+            background: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #hasil {
+            margin-top: 20px;
+            line-height: 2;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🍊 Kalkulator Harga Jeruk</h2>
+
+    <p>Masukkan berat jeruk (gram):</p>
+
+    <input type="number" id="berat" placeholder="Contoh: 1000">
+
+    <br>
+
+    <button onclick="hitungHarga()">Hitung Harga</button>
+
+    <div id="hasil"></div>
+</div>
+
+<script>
+    function hitungHarga() {
+        let berat = Number(document.getElementById("berat").value);
+
+        if (berat <= 0 || !Number.isFinite(berat)) {
+            document.getElementById("hasil").innerHTML =
+                "Masukkan berat jeruk yang benar!";
+            return;
+        }
+
+        let hargaPer100Gram = 500;
+
+        // Menghitung harga sebelum diskon
+        let totalHarga = (berat / 100) * hargaPer100Gram;
+
+        // Menghitung diskon 5%
+        let diskon = totalHarga * 5 / 100;
+
+        // Menghitung harga setelah diskon
+        let hargaAkhir = totalHarga - diskon;
+
+        document.getElementById("hasil").innerHTML =
+            "<h3>Hasil Perhitungan</h3>" +
+            "Berat Jeruk: " + berat + " gram<br>" +
+            "Total Harga Sebelum Diskon: Rp " + totalHarga.toLocaleString("id-ID") + "<br>" +
+            "Diskon 5%: Rp " + diskon.toLocaleString("id-ID") + "<br>" +
+            "<b>Total Harga Setelah Diskon: Rp " + hargaAkhir.toLocaleString("id-ID") + "</b>";
+    }
+    try {
+        hitungHarga();
+    } catch (err) {
+        alert("Terjadi kesalahan! \n" + err.name + " " + err.message);
+    }  e
+</script> */
+
+</body>
+</html>

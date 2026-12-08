@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function hari() {
+    let kode = Number(prompt("MASUKKAN KODE HARI: "));
+    let h = "";
+    
+    switch (kode) {
+      case 1:
+        h = "Senin"
+        break;
+      case 2:
+        h = "Selasa"
+        break;
+      case 3:
+        h = "Rabu"
+        break;
+      case 4:
+        h = "Kamis"
+        break;
+      case 5:
+        h = "Jumat"
+        break;
+      case 6:
+        h = "Sabtu"
+        break;
+      case 7:
+        h = "Minggu"
+        break;
+      default:
+        h = "HARI CUSTOM"
+    }
+    alert("Hari:"+ h)
+    console.log(h)
+}
+
+function login() {
+  let role = prompt("ROLE: ")
+  let dashboard = ""
+
+  switch (role.toUpperCase()) {
+    case "ADMIN":
+      dashboard = "DASHBOARD ADMIN"
+      break;
+    case "GURU":
+      dashboard = "DASHBOARD GURU"
+      break;
+    case "SISWA":
+      dashboard = "DASHBOARD SISWA"
+      break;
+    default:
+      dashboard = "ORA ADA"
+  }
+  alert(dashboard)
+  console.log(dashboard)
+}
+
+function jurusan() {
+  let kj = prompt("MASUKKAN JURUSAN")
+  let p = ""
+
+  switch(kj.toUpperCase()) {
+    case "PPLG":
+      p = "PEMROGRAMAN PERANGKAT LUNAK DAN GIM"
+      break;
+    case "TJKT":
+      p = "TEKNIK JARINGAN KOMPUTER DAN KOMUNIKASI"
+      break;
+    case "DKV":
+      p = "DESAIN KOMUNIKASI VISUAL"
+      break;
+    default:
+      p = "GADA JURUSAN KOCAK"
+  }
+  alert(p)
+  console.log(p)
+}
+
+function parkir() {
+  let k = prompt("KENDARAAN: ")
+  let t = 0
+
+  switch(k.toUpperCase()) {
+    case "SEPEDA":
+      t = 1000
+      break;
+    case "MOTOR":
+      t = 2000
+      break;
+    case "MOBIL":
+      t = 5000
+      break;
+    default:
+      t = "ORA ADA KENDARAAN"
+  }
+  alert("TARIF: " + t)
+  console.log(t)
+}
+
+function tantangan() {
+  let b = Number(prompt("BULAN: "))
+  let h = 0
+
+  switch(b) {
+    case 1:
+    case 3:
+    case 5:
+    case 7:
+    case 8:
+    case 10:
+    case 12:
+      h = 31
+      break;
+    case 4:
+    case 6:
+    case 9:
+    case 11:
+      h = 30
+      break;
+    case 2:
+      h = 28
+  }
+  alert("TOTAL HARI: " + h)
+  console.log(h)
+}
+
+hari()
+login()
+jurusan()
+parkir()
+tantangan()
+    </script>
+</body>
+</html>

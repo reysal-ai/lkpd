@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //while//
+        function baru (){
+            let angka = 1
+            while(angka < 50){
+                angka++;
+                if (angka % 2 !=0) {
+                    console.log (`ganjil ${angka}`);
+                }else {
+                    console.log (`genap ${angka}`);
+                }
+            }
+        }baru();
+      //for//
+        function makanan () {
+        let donat = 1;
+        do {
+            if (donat % 2 != 0) {
+                console.log(`ganjil ${donat}`);
+            } else {
+                console.log(`genap ${donat}`);
+            }
+            donat++;
+        } while (donat <= 50);
+        }makanan();
+         try{
+            gaji(); 
+        }catch(err){
+            alert("code error! \n" + err.name +  " " + err.message);
+        }
+  </script>
+</body>
+</html>
